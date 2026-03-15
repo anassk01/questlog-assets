@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="64" height="64" shape-rendering="crispEdges">
+    <desc>Legendary Warrior - Level 16-20 (Ultimate Form)</desc>
+    <path fill="#16213e" d="M3 1h1v1h-1zM7 1h1v1h-1zM2 2h1v1h2v1h1v-1h2v-1h1v2h1v1h1v2h-1v-1h-1v2h1v1h-1v2h1v1h-1v2h-1v-2h-1v-1h-1v1h1v2h1v1h-3v-1h-2v-1h-1v-2h-1v1h-1v2h-1v1h-1v-2h1v-1h1v-2h1v-1h-1v-1h-1v-2h1v1h1v-2zM12 4h1v1h-1zM14 4h1v1h-1zM12 5h3v2h-3zM12 7h3v2h-3zM12 9h3v2h-3zM12 11h3v1h-3zM13 13h1v1h-1z" />
+    <path fill="#e94560" d="M1 3h1v2h1v1h-1v2h-1v1h1v1h2v2h1v-1h1v1h3v-1h1v2h-7v-1h-2v-2h-1v-3h1v-2h1v-1zM11 5h1v1h-1zM15 5h1v2h-1zM15 8h1v2h-1zM15 11h1v1h-1zM14 13h1v1h-1zM3 13h1v1h-1zM11 11v1h1z" />
+    <path fill="#f5c518" d="M3 2h2v1h-1v1h-1v1h-1v2h1v1h1v1h1v2h1v1h2v-1h1v-2h1v-1h1v-1h1v-2h-1v-1h-1v-1h-1v-1h-2v1zM4 10h1v1h-1zM7 10h1v1h-1z" />
+    <path fill="#eaeaea" d="M4 3v1h1zM6 3h1v1zM5 4h1v3h1v-3zM13 4h1v7h-1z" />
+    <path fill="#4ecca3" d="M3 0h1v1h-1zM10 0h1v1h-1zM14 1h1v1h-1zM11 6h1v1h-1zM3 11h1v1h-1zM10 11h1v1h-1zM1 14h1v1h-1zM14 14h1v1h-1z" />
+</svg>
