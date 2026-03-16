@@ -9,11 +9,11 @@
 
   <path d="M0 140 L120 60 L240 140 L360 80 L500 140 L800 140 V200 H0 Z" fill="#533483" opacity="0.3" />
 
-  <rect x="500" y="100" width="80" height="60" fill="#16213e" />
+  <rect x="500" y="100" width="80" height="60" fill="#0d1526" />
   <rect x="490" y="80" width="100" height="20" fill="#1a1a2e" />
-  <rect x="530" y="120" width="20" height="20" fill="#f5c518" /> <rect x="650" y="90" width="70" height="70" fill="#16213e" />
+  <rect x="530" y="120" width="20" height="20" fill="#f5c518" /> <rect x="650" y="90" width="70" height="70" fill="#0d1526" />
   <rect x="640" y="70" width="90" height="25" fill="#1a1a2e" />
-  <rect x="675" y="115" width="20" height="20" fill="#f5c518" /> <rect x="0" y="160" width="800" height="40" fill="#16213e" />
+  <rect x="675" y="115" width="20" height="20" fill="#f5c518" /> <rect x="0" y="160" width="800" height="40" fill="#0d1526" />
   <rect x="20" y="175" width="12" height="4" fill="#1a1a2e" />
   <rect x="150" y="185" width="12" height="4" fill="#1a1a2e" />
   <rect x="340" y="170" width="12" height="4" fill="#1a1a2e" />
@@ -23,20 +23,20 @@
   <rect x="455" y="150" width="15" height="15" fill="#4ecca3" opacity="0.8" />
   <rect x="750" y="140" width="25" height="25" fill="#4ecca3" />
 
-  <rect x="120" y="100" width="8" height="60" fill="#533483" /> <rect x="210" y="100" width="8" height="60" fill="#533483" /> <rect x="110" y="80" width="120" height="60" fill="#16213e" /> <rect x="115" y="85" width="110" height="50" fill="#533483" opacity="0.5" /> <rect x="125" y="95" width="25" height="30" fill="#eaeaea" />
-  <rect x="130" y="105" width="15" height="4" fill="#16213e" opacity="0.3" />
+  <rect x="120" y="100" width="8" height="60" fill="#533483" /> <rect x="210" y="100" width="8" height="60" fill="#533483" /> <rect x="110" y="80" width="120" height="60" fill="#0d1526" /> <rect x="115" y="85" width="110" height="50" fill="#533483" opacity="0.5" /> <rect x="125" y="95" width="25" height="30" fill="#eaeaea" />
+  <rect x="130" y="105" width="15" height="4" fill="#0d1526" opacity="0.3" />
   <rect x="165" y="100" width="20" height="25" fill="#eaeaea" />
   <rect x="195" y="92" width="22" height="32" fill="#eaeaea" />
 
-  <rect x="100" y="90" width="12" height="16" fill="#16213e" /> <rect x="104" y="94" width="4" height="8" fill="#f5c518" /> <circle cx="106" cy="98" r="25" fill="#e94560" opacity="0.2" />
+  <rect x="100" y="90" width="12" height="16" fill="#0d1526" /> <rect x="104" y="94" width="4" height="8" fill="#f5c518" /> <circle cx="106" cy="98" r="25" fill="#e94560" opacity="0.2" />
   <circle cx="106" cy="98" r="12" fill="#f5c518" opacity="0.3" />
 
-  <rect x="250" y="150" width="8" height="12" fill="#16213e" />
-  <rect x="262" y="150" width="8" height="12" fill="#16213e" />
+  <rect x="250" y="150" width="8" height="12" fill="#0d1526" />
+  <rect x="262" y="150" width="8" height="12" fill="#0d1526" />
   <rect x="245" y="130" width="30" height="25" fill="#e94560" />
   <rect x="250" y="115" width="20" height="20" fill="#eaeaea" />
-  <rect x="254" y="123" width="4" height="4" fill="#16213e" />
-  <rect x="262" y="123" width="4" height="4" fill="#16213e" />
+  <rect x="254" y="123" width="4" height="4" fill="#0d1526" />
+  <rect x="262" y="123" width="4" height="4" fill="#0d1526" />
   
   <rect width="800" height="200" fill="url(#grad1)" opacity="0.3" pointer-events="none" />
   <defs>
