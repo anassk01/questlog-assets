@@ -1,9 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="64" height="64" shape-rendering="crispEdges">
-  <path fill="#16213e" d="M4 1h4v1H4z M3 2h1v1H3z M8 2h1v1H8z M2 3h1v4H2z M9 3h1v4H9z M13 4h1v9H13z M5 5h1v1H5z M7 5h1v1H7z M1 7h1v4H1z M3 7h1v6H3z M8 7h1v6H8z M10 7h1v1H10z M10 9h1v1H10z M2 10h1v1H2z M9 10h1v1H9z M4 12h4v1H4z M2 13h3v1H2z M7 13h3v1H7z"/>
-  
-  <path fill="#4ecca3" d="M4 2h4v1H4z M3 3h6v1H3z M3 4h1v3H3z M8 4h1v3H8z M2 7h1v3H2z M4 7h4v1H4z M9 7h1v3H9z M6 8h1v2H6z"/>
-  
-  <path fill="#eaeaea" d="M4 4h4v1H4z M4 5h1v1H4z M6 5h1v1H6z M4 6h4v1H4z M10 8h1v1H10z"/>
-  
-  <path fill="#a0a0a0" d="M13 3h1v1H13z M12 4h1v1H12z M11 5h1v7H11z M4 8h2v1H4z M7 8h1v1H7z M4 9h2v1H4z M7 9h1v1H7z M4 10h4v2H4z M12 12h1v1H12z M13 13h1v1H13z"/>
+  <path fill="#16213e" d="
+    M 5 1 h 5 v 1 h -5 Z
+    M 4 2 h 1 v 1 h -1 Z M 10 2 h 1 v 1 h -1 Z
+    M 3 3 h 1 v 1 h -1 Z M 11 3 h 1 v 1 h -1 Z M 13 3 h 1 v 1 h -1 Z
+    M 3 4 h 1 v 1 h -1 Z M 11 4 h 1 v 1 h -1 Z M 14 4 h 1 v 1 h -1 Z
+    M 3 5 h 1 v 1 h -1 Z M 6 5 h 1 v 1 h -1 Z M 8 5 h 1 v 1 h -1 Z M 11 5 h 1 v 1 h -1 Z M 14 5 h 1 v 1 h -1 Z
+    M 3 6 h 1 v 1 h -1 Z M 11 6 h 1 v 1 h -1 Z M 14 6 h 1 v 1 h -1 Z
+    M 4 7 h 1 v 1 h -1 Z M 10 7 h 1 v 1 h -1 Z M 14 7 h 1 v 1 h -1 Z
+    M 3 8 h 1 v 1 h -1 Z M 11 8 h 1 v 1 h -1 Z M 14 8 h 1 v 1 h -1 Z
+    M 2 9 h 1 v 1 h -1 Z M 11 9 h 1 v 1 h -1 Z M 14 9 h 1 v 1 h -1 Z
+    M 1 10 h 1 v 1 h -1 Z M 5 10 h 5 v 1 h -5 Z M 12 10 h 1 v 1 h -1 Z M 14 10 h 1 v 1 h -1 Z
+    M 1 11 h 1 v 1 h -1 Z M 6 11 h 1 v 1 h -1 Z M 8 11 h 1 v 1 h -1 Z M 12 11 h 2 v 1 h -2 Z
+    M 2 12 h 5 v 1 h -5 Z M 8 12 h 5 v 1 h -5 Z
+    M 3 13 h 1 v 1 h -1 Z M 6 13 h 1 v 1 h -1 Z M 8 13 h 1 v 1 h -1 Z M 11 13 h 1 v 1 h -1 Z
+    M 3 14 h 1 v 1 h -1 Z M 6 14 h 1 v 1 h -1 Z M 8 14 h 1 v 1 h -1 Z M 11 14 h 1 v 1 h -1 Z
+    M 3 15 h 4 v 1 h -4 Z M 8 15 h 4 v 1 h -4 Z
+  "/>
+
+  <path fill="#4ecca3" d="
+    M 5 2 h 5 v 1 h -5 Z
+    M 4 3 h 3 v 1 h -3 Z M 8 3 h 3 v 1 h -3 Z
+    M 4 4 h 1 v 1 h -1 Z M 10 4 h 1 v 1 h -1 Z
+    M 4 5 h 1 v 1 h -1 Z M 10 5 h 1 v 1 h -1 Z
+    M 4 6 h 1 v 1 h -1 Z M 10 6 h 1 v 1 h -1 Z
+    M 5 7 h 5 v 1 h -5 Z
+    M 4 8 h 2 v 1 h -2 Z M 9 8 h 2 v 1 h -2 Z
+    M 3 9 h 3 v 1 h -3 Z M 9 9 h 2 v 1 h -2 Z
+    M 2 10 h 3 v 1 h -3 Z M 10 10 h 2 v 1 h -2 Z
+    M 2 11 h 2 v 1 h -2 Z M 9 11 h 3 v 1 h -3 Z
+  "/>
+
+  <path fill="#eaeaea" d="
+    M 5 4 h 5 v 1 h -5 Z
+    M 5 5 h 1 v 1 h -1 Z M 7 5 h 1 v 1 h -1 Z M 9 5 h 1 v 1 h -1 Z
+    M 5 6 h 5 v 1 h -5 Z
+    M 11 7 h 1 v 1 h -1 Z
+    M 4 11 h 2 v 1 h -2 Z
+  "/>
+
+  <path fill="#a0a0a0" d="
+    M 7 3 h 1 v 1 h -1 Z
+    M 13 4 h 1 v 1 h -1 Z
+    M 12 5 h 1 v 1 h -1 Z
+    M 12 6 h 1 v 1 h -1 Z
+    M 12 7 h 1 v 1 h -1 Z
+    M 6 8 h 3 v 1 h -3 Z M 12 8 h 1 v 1 h -1 Z
+    M 6 9 h 3 v 1 h -3 Z M 12 9 h 1 v 1 h -1 Z
+    M 13 10 h 1 v 1 h -1 Z
+    M 4 13 h 2 v 1 h -2 Z M 9 13 h 2 v 1 h -2 Z
+    M 4 14 h 2 v 1 h -2 Z M 9 14 h 2 v 1 h -2 Z
+  "/>
 </svg>

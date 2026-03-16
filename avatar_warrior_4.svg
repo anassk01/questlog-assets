@@ -1,8 +1,93 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="64" height="64" shape-rendering="crispEdges">
-    <desc>Legendary Warrior - Level 16-20 (Ultimate Form)</desc>
-    <path fill="#16213e" d="M3 1h1v1h-1zM7 1h1v1h-1zM2 2h1v1h2v1h1v-1h2v-1h1v2h1v1h1v2h-1v-1h-1v2h1v1h-1v2h1v1h-1v2h-1v-2h-1v-1h-1v1h1v2h1v1h-3v-1h-2v-1h-1v-2h-1v1h-1v2h-1v1h-1v-2h1v-1h1v-2h1v-1h-1v-1h-1v-2h1v1h1v-2zM12 4h1v1h-1zM14 4h1v1h-1zM12 5h3v2h-3zM12 7h3v2h-3zM12 9h3v2h-3zM12 11h3v1h-3zM13 13h1v1h-1z" />
-    <path fill="#e94560" d="M1 3h1v2h1v1h-1v2h-1v1h1v1h2v2h1v-1h1v1h3v-1h1v2h-7v-1h-2v-2h-1v-3h1v-2h1v-1zM11 5h1v1h-1zM15 5h1v2h-1zM15 8h1v2h-1zM15 11h1v1h-1zM14 13h1v1h-1zM3 13h1v1h-1zM11 11v1h1z" />
-    <path fill="#f5c518" d="M3 2h2v1h-1v1h-1v1h-1v2h1v1h1v1h1v2h1v1h2v-1h1v-2h1v-1h1v-1h1v-2h-1v-1h-1v-1h-1v-1h-2v1zM4 10h1v1h-1zM7 10h1v1h-1z" />
-    <path fill="#eaeaea" d="M4 3v1h1zM6 3h1v1zM5 4h1v3h1v-3zM13 4h1v7h-1z" />
-    <path fill="#4ecca3" d="M3 0h1v1h-1zM10 0h1v1h-1zM14 1h1v1h-1zM11 6h1v1h-1zM3 11h1v1h-1zM10 11h1v1h-1zM1 14h1v1h-1zM14 14h1v1h-1z" />
+  <!-- Glowing white highlights and magical sparkles -->
+  <g fill="#eaeaea">
+    <rect x="14" y="0" width="1" height="1" />
+    <rect x="6" y="2" width="1" height="1" />
+    <rect x="11" y="2" width="2" height="1" />
+    <rect x="11" y="3" width="2" height="1" />
+    <rect x="6" y="4" width="1" height="1" />
+    <rect x="11" y="4" width="2" height="1" />
+    <rect x="11" y="5" width="2" height="1" />
+    <rect x="11" y="6" width="2" height="1" />
+    <rect x="6" y="7" width="1" height="1" />
+    <rect x="14" y="10" width="1" height="1" />
+    <rect x="10" y="12" width="1" height="1" />
+  </g>
+
+  <!-- Teal magic particles radiating power -->
+  <g fill="#4ecca3">
+    <rect x="2" y="1" width="1" height="1" />
+    <rect x="15" y="2" width="1" height="1" />
+    <rect x="0" y="4" width="1" height="1" />
+    <rect x="15" y="5" width="1" height="1" />
+    <rect x="15" y="9" width="1" height="1" />
+    <rect x="0" y="13" width="1" height="1" />
+    <rect x="13" y="14" width="1" height="1" />
+  </g>
+
+  <!-- Roaring flames and flowing legendary cape -->
+  <g fill="#e94560">
+    <rect x="11" y="1" width="2" height="1" />
+    <rect x="10" y="2" width="1" height="1" />
+    <rect x="13" y="2" width="1" height="1" />
+    <rect x="9" y="3" width="2" height="1" />
+    <rect x="13" y="3" width="2" height="1" />
+    <rect x="10" y="4" width="1" height="1" />
+    <rect x="13" y="4" width="1" height="1" />
+    <rect x="2" y="5" width="2" height="1" />
+    <rect x="9" y="5" width="2" height="1" />
+    <rect x="13" y="5" width="2" height="1" />
+    <rect x="1" y="6" width="3" height="1" />
+    <rect x="10" y="6" width="1" height="1" />
+    <rect x="13" y="6" width="1" height="1" />
+    <rect x="1" y="7" width="3" height="1" />
+    <rect x="0" y="8" width="3" height="1" />
+    <rect x="0" y="9" width="4" height="1" />
+    <rect x="1" y="10" width="2" height="1" />
+    <rect x="0" y="11" width="3" height="1" />
+    <rect x="1" y="12" width="3" height="1" />
+    <rect x="2" y="13" width="2" height="1" />
+    <rect x="3" y="14" width="1" height="1" />
+  </g>
+
+  <!-- Ornate golden armor, crown, and crossguard -->
+  <g fill="#f5c518">
+    <rect x="5" y="2" width="1" height="1" />
+    <rect x="7" y="2" width="1" height="1" />
+    <rect x="5" y="3" width="3" height="1" />
+    <rect x="5" y="5" width="1" height="1" />
+    <rect x="7" y="5" width="1" height="1" />
+    <rect x="4" y="6" width="5" height="1" />
+    <rect x="5" y="7" width="1" height="1" />
+    <rect x="7" y="7" width="2" height="1" />
+    <rect x="10" y="7" width="4" height="1" />
+    <rect x="4" y="8" width="6" height="1" />
+    <rect x="5" y="9" width="1" height="1" />
+    <rect x="7" y="9" width="1" height="1" />
+    <rect x="11" y="9" width="2" height="1" />
+    <rect x="5" y="10" width="1" height="1" />
+    <rect x="7" y="10" width="1" height="1" />
+    <rect x="6" y="11" width="1" height="1" />
+    <rect x="5" y="12" width="1" height="1" />
+    <rect x="7" y="12" width="1" height="1" />
+    <rect x="5" y="13" width="1" height="1" />
+    <rect x="7" y="13" width="1" height="1" />
+  </g>
+
+  <!-- Dark details, shadows, visor, hand, and heavy boots -->
+  <g fill="#16213e">
+    <rect x="5" y="4" width="1" height="1" />
+    <rect x="7" y="4" width="1" height="1" />
+    <rect x="6" y="5" width="1" height="1" />
+    <rect x="4" y="7" width="1" height="1" />
+    <rect x="9" y="7" width="1" height="1" />
+    <rect x="14" y="7" width="1" height="1" />
+    <rect x="10" y="8" width="3" height="1" />
+    <rect x="6" y="9" width="1" height="1" />
+    <rect x="6" y="10" width="1" height="1" />
+    <rect x="5" y="11" width="1" height="1" />
+    <rect x="7" y="11" width="1" height="1" />
+    <rect x="4" y="14" width="2" height="1" />
+    <rect x="7" y="14" width="2" height="1" />
+  </g>
 </svg>
